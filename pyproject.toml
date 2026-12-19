@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "issn-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved ISSN with modulus-11 weights 8 through 2."
+keywords = ["issn", "check-digit", "modulus", "serial", "identifier", "offline"]
+
+[project.scripts]
+issn-check = "issn_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/issn-check"
+Issues = "https://github.com/bde-labs/issn-check/issues"
+
+[tool.setuptools]
+packages = ["issn_check"]
